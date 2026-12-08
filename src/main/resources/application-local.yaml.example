@@ -1,0 +1,8 @@
+# 复制本文件为 application-local.yaml，填入你自己的连接信息
+# application-local.yaml 已被 .gitignore 忽略，不会被提交
+spring:
+  datasource:
+    password: 你的MySQL密码
+  redis:
+    host: 127.0.0.1
+    password: 你的Redis密码
