@@ -55,8 +55,8 @@ Lua 预扣成功后把订单写入 Redis Stream 即返回订单号，由独立�
 ## 运行
 
 ```bash
-# 1. 导入数据库
-mysql -uroot -p hmdp < src/main/resources/db/schema.sql
+# 1. 导入数据库（schema.sql 内含 CREATE DATABASE / USE，直接整文件执行即可）
+mysql -uroot -p < src/main/resources/db/schema.sql
 
 # 2. 配置本地连接信息
 cp src/main/resources/application-local.yaml.example src/main/resources/application-local.yaml

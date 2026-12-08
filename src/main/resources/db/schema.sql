@@ -17,6 +17,10 @@
 SET NAMES utf8mb4;
 SET FOREIGN_KEY_CHECKS = 0;
 
+-- 建库并切换（已存在则不报错，数据不会被清空）
+CREATE DATABASE IF NOT EXISTS `hmdp` DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_general_ci;
+USE `hmdp`;
+
 -- ----------------------------
 -- Table structure for tb_blog
 -- ----------------------------
